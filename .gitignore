@@ -1,0 +1,24 @@
+
+# Arquivos compilados em C
+*.exe
+*.o
+*.out
+*.a
+*.so
+*.dll
+
+# Diretórios de build (se você criar)
+build/
+bin/
+
+# Arquivos temporários e de backup
+*.tmp
+*.log
+*.swp
+*.bak
+
+# IDEs comuns (adicione se usar)
+.vscode/
+.idea/
+
+
